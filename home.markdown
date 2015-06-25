@@ -15,7 +15,7 @@ This software has been developed for multiple platforms and designed to add new 
 
 ## Related projects
 A specific hardware has been created to include this software:
-* [Noodleboard](https://github.com/javifercep/Noodleboard)
+* [Noodleboard](http://gitlab.euridies.com/javi/Noodleboard.git)
 * [Curryboard](https://github.com/javifercep/Curryboard)
 * [Chiliboard](https://github.com/javifercep/Chiliboard) 
 
