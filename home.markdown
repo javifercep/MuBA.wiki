@@ -1,0 +1,21 @@
+# Multi Bus Analyzer
+
+## Overview
+Multi Bus Analyzer project consists on a software development of a modular system for communication buses analysis. It is focused on the automotive sector, but it can be extended to many other sectors.
+This software has been developed for multiple platforms and designed to add new supported protocols in a fast way.
+
+## Table of contents
+1. Architecture
+2. MuBA Node
+ * Core
+3. MuBA Protocols
+ * Transfer Protocol
+ * Configuration Protocol
+ * Operation Protocol
+
+## Related projects
+A specific hardware has been created to include this software:
+* [Noodleboard](https://github.com/javifercep/Noodleboard)
+* [Curryboard](https://github.com/javifercep/Curryboard)
+* [Chiliboard](https://github.com/javifercep/Chiliboard) 
+
