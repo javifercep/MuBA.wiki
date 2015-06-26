@@ -5,9 +5,9 @@ Multi Bus Analyzer project consists on a software development of a modular syste
 This software has been developed for multiple platforms and designed to add new supported protocols in a fast way.
 
 ## Table of contents
-1. [Architecture](Architecture)
+1. [System architecture](Architecture)
 2. [MuBA Node](MuBA-node)
- * MuBA application
+ * Operation description
  * Bus/Protocol Interface
  * MuBA Library
  * Device support
