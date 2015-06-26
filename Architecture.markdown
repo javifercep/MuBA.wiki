@@ -1,4 +1,4 @@
-# Architecture
+# System Architecture
 
 The main objective of the MuBA project is to offer an unified solution to analyze the maximum number of buses and protocols. There are all kind of interfaces in the industry, with a very different range of electrical characteristics and protocols formats. Therefore, in the best situation, this solution must be fitted in different platforms to reach any required specification.
 
