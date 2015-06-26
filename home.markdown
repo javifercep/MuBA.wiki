@@ -7,14 +7,15 @@ This software has been developed for multiple platforms and designed to add new 
 ## Table of contents
 1. [System architecture](Architecture)
 2. [MuBA Node](MuBA-node)
- * Operation description
- * Bus/Protocol Interface
- * MuBA Library
- * Device support
-3. MuBA Protocols
- * Transfer Protocol
- * Configuration Protocol
- * Operation Protocol
+ * [Operation description](operation-description)
+ * [Bus/Protocol Interface](bus-interface)
+ * [MuBA Library](MuBA-library)
+ * [Device support](Device-support)
+3. [MuBA Protocols](MuBA-protocols)
+ * [Transfer Protocol](Transfer-protocol)
+ * [Configuration Protocol](Configuration-protocol)
+ * [Operation Protocol](Operation-protocol)
+4. [MuBA Demo](Muba-demo)
 
 ## Related projects
 A specific hardware has been created to include this software:
