@@ -6,8 +6,11 @@ This software has been developed for multiple platforms and designed to add new 
 
 ## Table of contents
 1. [Architecture](Architecture)
-2. MuBA Node
- * Core
+2. [MuBA Node](MuBA-node)
+ * MuBA application
+ * Bus/Protocol Interface
+ * MuBA Library
+ * Device support
 3. MuBA Protocols
  * Transfer Protocol
  * Configuration Protocol
