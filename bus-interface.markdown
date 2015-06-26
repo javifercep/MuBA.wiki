@@ -21,12 +21,12 @@ The application only can enable or disable the interface. If a enable command is
 #### Bus structure
 This structure must be used by all the interfaces in this project. It doesn't matters if a driver stack is used or the interface is implemented directly with the MCU registers. At the end, the next function must be available in an interface API:
 ``` c
- * **int32_t Init(void)**. Initializes the interface.
- * **int32_t DeInit(void)**. Deinitializes the interface.
- * **uint32_t DataAvailable(void)**. Check how many frames are available.
- * **uint32_t SizeDataAvailable(void). Check the size of the first available frame.
- * **uint32_t Read(uint8_t *data, uint32_t size)**. Read data from the interface.
- * **uint32_t Write(uint8_t *data, uint32_t size)**. Write data to the interface.
- * **int32_t Configuration(uint16_t param, void *arg)**. Configures the interface. This function is called by the [Configuration protocol](Configuration-protocol).
+int32_t Init(void). /* Initializes the interface. */
+int32_t DeInit(void). /* Deinitializes the interface. */
+uint32_t DataAvailable(void). /* Check how many frames are available. */
+uint32_t SizeDataAvailable(void). /* Check the size of the first available frame. */
+uint32_t Read(uint8_t *data, uint32_t size). /* Read data from the interface. */
+uint32_t Write(uint8_t *data, uint32_t size). /* Write data to the interface. */
+int32_t Configuration(uint16_t param, void *arg)./* Configures the interface. This function is called by the Configuration protocol. */
 ```
 Further information will be available in the Doxygen documentation (In process).
