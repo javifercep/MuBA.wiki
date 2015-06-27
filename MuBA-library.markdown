@@ -10,12 +10,12 @@ Therefore, the library is based on three protocols:
 
 ### MuBA Dictionary
 The MuBA Dictionary contains a set of registers that allows to the MuBA Node to configure its parameters to get the desired functionality. A register in this diciontary is composed by:
- * **Register index**.
- * **Register access**.
- * **Register type**.
- * **Register size**.
- * **Register description**.
- * **Register data**.
+ * **Register index**. Position of hte register in the dictionary
+ * **Register access**. Register may be: ReadWrite, Rean Only or Write Only
+ * **Register type**. Register may be interpreted as UNSIGNED or SIGNED and as a CHAR or BINARY
+ * **Register size**. Size of the register
+ * **Register description**. Includes a short string with the meaning of the register. 
+ * **Register data**. Value of the register.
 
 ### MuBA State Machine
 The MuBA state machine is still under development. Current implementation allows to enable or disable the End bus interfaces.
