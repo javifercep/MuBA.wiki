@@ -19,4 +19,5 @@ First a read description of all the register is done. A list with the available 
 ### Demo link
 [Link](https://youtu.be/LWpqb9rD0Fk)
 
-
+### [Next section](operation-demo)
+### [Go home](home)
