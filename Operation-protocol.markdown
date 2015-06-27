@@ -28,3 +28,6 @@ There is a single operation. However, this command manage two kind of state mach
  * **MuBA Node state machine**. This state machine is under development. 
 
 A MuBA state machine request is done putting a 0xFF value into the destination interface.
+
+### [Top section](MuBA-protocol)
+### [Go home](home)
