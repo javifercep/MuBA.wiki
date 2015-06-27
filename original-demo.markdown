@@ -20,5 +20,5 @@ In this demos still didn't exist the MuBA node for windows. The USB is a VCP and
 The next link point to a very boring video. It demonstrates my inability to develop beautiful GUI, interesting videos but demonstrates the capability of the MuBA solution. 
 [Link](https://youtu.be/_oatUvIvPpk)
 
-
-
+### [Next section](transfer-demo)
+### [Go home](home)
