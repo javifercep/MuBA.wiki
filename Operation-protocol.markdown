@@ -10,7 +10,7 @@ A long term objective is to develop an efficient power  management of the MuBA n
 #### Special actions
 In all complex systems, there are special actions that help to the application to configure properly the element parameters. The operation protocol is though to execute function like:
  * **Scan process**. This scan will give a different address to each MuBA node connected at the same network automatically.
-* **Configuration process**. A MuBA node will be able to get all the dictionary information of other MuBA node at once and without external information such as EDS files.
+ * **Configuration process**. A MuBA node will be able to get all the dictionary information of other MuBA node at once and without external information such as EDS files.
 
 ### Frame
 The frame is fited into the data field of a transfer protocol and is composed by a header and a command field:
@@ -24,7 +24,7 @@ The frame is fited into the data field of a transfer protocol and is composed by
 
 ### Operation
 There is a single operation. However, this command manage two kind of state machines:
- * **Bus/Interface state machine**. This state machines are described into the [Bus / interface description](bus-interface)
+ * **Bus/Interface state machine**. These state machines are described into the [Bus / interface description](bus-interface)
  * **MuBA Node state machine**. This state machine is under development. 
 
 A MuBA state machine request is done putting a 0xFF value into the destination interface.
