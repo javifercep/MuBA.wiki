@@ -78,3 +78,6 @@ Therefore, the destination ID and source ID address are composed by this 2 ident
 | -------------|---------- |
 | Node ID | Interface ID  | 
 | 5 MSB bits | 3 LSB bits |
+
+### [Next section](configuration-protocol)
+### [Go home](home)
