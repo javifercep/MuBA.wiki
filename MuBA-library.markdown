@@ -19,3 +19,6 @@ The MuBA Dictionary contains a set of registers that allows to the MuBA Node to 
 
 ### MuBA State Machine
 The MuBA state machine is still under development. Current implementation allows to enable or disable the End bus interfaces.
+
+### [Next section](device-support)
+### [Go home](home)
