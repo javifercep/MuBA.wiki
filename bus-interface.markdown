@@ -30,3 +30,6 @@ uint32_t Write(uint8_t *data, uint32_t size). /* Write data to the interface. */
 int32_t Configuration(uint16_t param, void *arg)./* Configures the interface. This function is called by the Configuration protocol. */
 ```
 Further information will be available in the Doxygen documentation (In process).
+
+### [Next section](MuBA-library)
+### [Go home](home)
