@@ -15,11 +15,12 @@ This software has been developed for multiple platforms and designed to add new 
  * [Transfer Protocol](Transfer-protocol)
  * [Configuration Protocol](Configuration-protocol)
  * [Operation Protocol](Operation-protocol)
+4. [MuBA Dictionary(MuBA-dictionary)
 4. [MuBA Demo](Muba-demo)
 
 ## Related projects
 A specific hardware has been created to include this software:
-* [Noodleboard](http://gitlab.euridies.com/javi/Noodleboard.git)
+* [Noodleboard](https://gitlab.euridies.com/javi/Noodleboard)
 * [Curryboard](https://github.com/javifercep/Curryboard)
-* [Chiliboard](https://github.com/javifercep/Chiliboard) 
+* [Chiliboard](https://gitlab.euridies.com/javi/Chiliboard) 
 
