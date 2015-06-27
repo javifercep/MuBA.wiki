@@ -17,6 +17,10 @@ This software has been developed for multiple platforms and designed to add new 
  * [Operation Protocol](Operation-protocol)
 4. [MuBA Dictionary](MuBA-dictionary)
 5. [MuBA Demo](Muba-demo)
+ * [Original concept](original-demo)
+ * [Transfer protocol demo](transfer-demo)
+ * [Configuration protocol demo](configuration-demo)
+ * [Operation protocol demo](operation-demo)
 
 ## Related projects
 A specific hardware has been created to include this software:
