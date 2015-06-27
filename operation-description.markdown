@@ -28,8 +28,7 @@ The next diagram shows a MuBA node example. The node is composed by 2 interfaces
 ![ApplicationLayer](http://gitlab.euridies.com/javi/MuBA/uploads/d36c097e984553c1122ef5d837c1d8be/ApplicationLayer.png)
 
 A detailed description of the lower layers of these three main tasks is located in the next section.
-## Next section
- * []()
 
-## Parent link
-* [MuBA Node](MuBA-node)
+### [Next section](bus-interface)
+
+### [Go home](home)
