@@ -15,8 +15,8 @@ This software has been developed for multiple platforms and designed to add new 
  * [Transfer Protocol](Transfer-protocol)
  * [Configuration Protocol](Configuration-protocol)
  * [Operation Protocol](Operation-protocol)
-4. [MuBA Dictionary(MuBA-dictionary)
-4. [MuBA Demo](Muba-demo)
+4. [MuBA Dictionary](MuBA-dictionary)
+5. [MuBA Demo](Muba-demo)
 
 ## Related projects
 A specific hardware has been created to include this software:
