@@ -12,10 +12,6 @@ On the other hand, an automatic register identification process is under study t
 #### Generate dinamic registers
 This feature is not implemented and is under study. It could be interesting to generate dinamically new registers in run time. 
 
-### [Next section](operation-protocol)
-### [Go home](home)
-
-
 ### Frame
 The frame is fited into the data field of a transfer protocol and is composed by a header and a data field:
 
@@ -102,3 +98,6 @@ In a full access request, the resulting sequence is:
 
 #### Write description operation
 This mode is under study. This operation will be used to create registers during run time.
+
+### [Next section](operation-protocol)
+### [Go home](home)
