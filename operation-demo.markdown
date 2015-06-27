@@ -14,3 +14,6 @@ This demo shows how works the current implementation of the operation protocol
 This demo show how an interface has to be enabled to get data from it. First, the UART interface is disabled, so the MotionLab software doesn't find any device. Next, the UART interface is enabled. Finally, the MotionLab is able to find a device because now the UART interface is getting and transfering data.
 
 ### Demo link
+
+### [Top section](MuBA-demo)
+### [Go home](home)
