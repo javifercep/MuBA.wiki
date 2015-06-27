@@ -8,7 +8,7 @@ Therefore, the library is based on three protocols:
  * [Configuration protocol](Configuration-protocol). Allows to write/read registers into/from the MuBA dictionary.
  * [Operation protocol](Operation-protocol). Manages the MuBA state machine and execute special actions like a Scan process (addressing method) or the configuration process.
 
-### MuBA Dictionary
+### [MuBA Dictionary](MuBA-dictionary)
 The MuBA Dictionary contains a set of registers that allows to the MuBA Node to configure its parameters to get the desired functionality. A register in this diciontary is composed by:
  * **Register index**. Position of hte register in the dictionary
  * **Register access**. Register may be: ReadWrite, Rean Only or Write Only
