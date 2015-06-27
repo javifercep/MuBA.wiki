@@ -20,7 +20,7 @@ The frame is fited into the data field of a transfer protocol and is composed by
 | 1 byte    | 1 byte                                    | 
 
  * **New state**. Contains the new state that the node/interface must reach.
- * **Destination interface **. Indicates the destination state machine: interface state machine or MuBA node interface state machine.
+ * **Destination interface**. Indicates the destination state machine: interface state machine or MuBA node interface state machine.
 
 ### Operation
 There is a single operation. However, this command manage two kind of state machines:
