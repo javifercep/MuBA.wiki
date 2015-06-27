@@ -5,3 +5,6 @@ In some platforms like [Noodleboard](https://gitlab.euridies.com/javi/Noodleboar
 LEDs, GPIO, ADC, DAC and other common MCU peripherals are managed by this API. The application have access to this resources using the [Configuration protocol](Configuration-protocol).
 
 Further information about this API will be available on Doxygen documentation (In process) 
+
+### [Top section](MuBA-node)
+### [Go home](home)
