@@ -29,5 +29,5 @@ There is a single operation. However, this command manage two kind of state mach
 
 A MuBA state machine request is done putting a 0xFF value into the destination interface.
 
-### [Top section](MuBA-protocol)
+### [Top section](MuBA-protocols)
 ### [Go home](home)
